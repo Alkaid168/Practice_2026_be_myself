@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>二分查找代码示例（整数数组） - 二分算法教学</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="slide ">
+        <div class="slide-header">
+            <h1>二分查找代码示例（整数数组）</h1>
+            
+        </div>
+
+        <div class="content">
+            
+            <div class="code-card">
+                <pre><code>// 在升序数组中查找 target 的位置
+int binary_search(vector<int>& nums, int target) {
+    int left = 0, right = nums.size() - 1;
+    while (left <= right) {
+        int mid = left + (right - left) / 2;
+        if (nums[mid] == target) {
+            return mid;
+        } else if (nums[mid] < target) {
+            left = mid + 1;
+        } else {
+            right = mid - 1;
+        }
+    }
+    return -1; // 未找到
+}</code></pre>
+            </div>
+
+            <div class="keypoint-card">
+                <h4>代码说明</h4>
+                <p>关键点：二分查找框架、循环条件、边界处理。</p>
+            </div>
+
+            
+
+            
+        </div>
+
+        <div class="footer">
+            <p>第 9 页 · 二分算法教学</p>
+        </div>
+    </div>
+</body>
+</html>

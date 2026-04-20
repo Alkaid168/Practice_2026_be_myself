@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"C:\\\\Users\\\\51044\\\\.claude\\\\skills\\\\ACACer\\\\references\" && mkdir -p \"C:\\\\Users\\\\51044\\\\.claude\\\\skills\\\\ACACer\\\\scripts\")",
+      "Bash(cd \"F:/my_codes/Practice_2026_be_myself/chaojitest/Float_Addition_Problem\" && g++ -o solveit solveit.cpp -std=c++11 2>&1)",
+      "Bash(cd \"F:/my_codes/Practice_2026_be_myself/PPTX\" && node create_ppt.js)",
+      "Bash(python -c \"import pptx; print\\('python-pptx available'\\)\" 2>/dev/null || echo \"python-pptx not available\")",
+      "Bash(pip list:*)",
+      "Bash(cd \"F:/my_codes/Practice_2026_be_myself/PPTX\" && python create_ppt_python.py)",
+      "Bash(cd \"F:/my_codes/Practice_2026_be_myself/PPTX\" && rm -f slide1.html slide2.html slide3.html slide4.html slide5.html create_ppt.js create_ppt_python.py)",
+      "Bash(ls -la \"C:\\\\Users\\\\51044\\\\.claude\\\\projects\\\\F--my-codes-Practice-2026-be-myself\\\\memory\\\\\" 2>/dev/null || echo \"Memory directory does not exist or is empty\")",
+      "Bash(mkdir -p \"F:\\\\my_codes\\\\Practice_2026_be_myself\\\\temp_pptx\" && cd \"F:\\\\my_codes\\\\Practice_2026_be_myself\\\\temp_pptx\" && pwd)",
+      "Bash(cd \"F:\\\\my_codes\\\\Practice_2026_be_myself\\\\temp_pptx\" && node convert.js 2>&1)",
+      "Bash(npm list:*)",
+      "Bash(cd \"F:\\\\my_codes\\\\Practice_2026_be_myself\\\\temp_pptx\" && npm init -y 2>&1)",
+      "Bash(cd \"F:\\\\my_codes\\\\Practice_2026_be_myself\\\\temp_pptx\" && npm install pptxgenjs 2>&1 | tail -20)",
+      "Bash(cd \"F:\\\\my_codes\\\\Practice_2026_be_myself\\\\temp_pptx\" && npm install playwright sharp 2>&1 | tail -20)",
+      "Bash(cd \"F:\\\\my_codes\\\\Practice_2026_be_myself\\\\temp_pptx\" && npx playwright install chromium 2>&1 | tail -10)",
+      "Bash(cd \"F:\\\\my_codes\\\\Practice_2026_be_myself\" && rm -rf temp_pptx 2>&1)",
+      "Bash(cmd /c \"rmdir /s /q \\\\\"F:\\\\my_codes\\\\Practice_2026_be_myself\\\\temp_pptx\\\\\"\" 2>&1)",
+      "Bash(powershell -Command \"Remove-Item -Path 'F:\\\\my_codes\\\\Practice_2026_be_myself\\\\temp_pptx' -Force -Recurse -ErrorAction SilentlyContinue\" 2>&1)",
+      "Bash(taskkill /F /IM node.exe 2>&1 | head -10)",
+      "Bash(powershell -Command \"Get-Process | Where-Object {$_.Path -like '*temp_pptx*'}\" 2>&1)",
+      "Bash(cmd /c \"attrib -R -S -H \\\\\"F:\\\\my_codes\\\\Practice_2026_be_myself\\\\temp_pptx\\\\*\\\\\" /S /D\" 2>&1)",
+      "Bash(cmd /c \"taskkill /F /IM chrome.exe 2>nul\" 2>&1)",
+      "Bash(cmd /c \"taskkill /F /IM chromium.exe 2>nul\" 2>&1)",
+      "Bash(cmd /c \"rd /s /q \\\\\"F:\\\\my_codes\\\\Practice_2026_be_myself\\\\temp_pptx\\\\\"\" 2>&1)"
+    ]
+  }
+}

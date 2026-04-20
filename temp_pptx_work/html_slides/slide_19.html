@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>浮点数二分 - 二分算法教学</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="slide ">
+        <div class="slide-header">
+            <h1>浮点数二分</h1>
+            
+        </div>
+
+        <div class="content">
+            
+            <div class="text-card">
+                <p>当答案是一个实数时，可以使用浮点数二分。</p><p></p><p>模板：</p><p>while (right - left > eps) {</p><p>    double mid = (left + right) / 2;</p><p>    if (check(mid)) {</p><p>        right = mid;</p><p>    } else {</p><p>        left = mid;</p><p>    }</p><p>}</p><p></p><p>eps 通常取 1e-6 或 1e-7。</p>
+            </div>
+
+            
+            <div class="image-container">
+                <div class="image-placeholder">
+                    <p class="placeholder-text">示意图</p>
+                    <p class="placeholder-subtext">可插入红绿灯法图示</p>
+                </div>
+            </div>
+            
+
+            
+            <div class="traffic-light-visual">
+                <div class="traffic-light-container">
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="divider-arrow">
+                        <p>→ 分界线 →</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                </div>
+            </div>
+            
+
+            
+
+            
+        </div>
+
+        <div class="footer">
+            <p>第 19 页 · 二分算法教学</p>
+        </div>
+    </div>
+</body>
+</html>

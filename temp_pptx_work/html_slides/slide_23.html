@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>二分查找的复杂度分析 - 二分算法教学</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="slide ">
+        <div class="slide-header">
+            <h1>二分查找的复杂度分析</h1>
+            
+        </div>
+
+        <div class="content">
+            
+            <div class="text-card">
+                <p>时间复杂度：O(log n)</p><p></p><p>每次迭代区间减半：</p><p>n → n/2 → n/4 → ... → 1</p><p></p><p>经过 k 次迭代后，区间长度为 n/2^k ≤ 1</p><p>解得 k ≈ log₂n</p><p></p><p>空间复杂度：O(1)（迭代实现）</p>
+            </div>
+
+            
+            <div class="image-container">
+                <div class="image-placeholder">
+                    <p class="placeholder-text">示意图</p>
+                    <p class="placeholder-subtext">可插入红绿灯法图示</p>
+                </div>
+            </div>
+            
+
+            
+            <div class="traffic-light-visual">
+                <div class="traffic-light-container">
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="divider-arrow">
+                        <p>→ 分界线 →</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                </div>
+            </div>
+            
+
+            
+
+            
+        </div>
+
+        <div class="footer">
+            <p>第 23 页 · 二分算法教学</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>STL lower_bound 与 upper_bound - 二分算法教学</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="slide ">
+        <div class="slide-header">
+            <h1>STL lower_bound 与 upper_bound</h1>
+            
+        </div>
+
+        <div class="content">
+            
+            <div class="code-card">
+                <pre><code>#include <algorithm>
+#include <vector>
+using namespace std;
+
+vector<int> nums = {1, 2, 3, 3, 3, 5, 7};
+
+// lower_bound: 第一个 ≥ target 的位置
+auto it1 = lower_bound(nums.begin(), nums.end(), 3);
+// it1 指向 nums[2] (值为3)
+
+// upper_bound: 第一个 > target的位置
+auto it2 = upper_bound(nums.begin(), nums.end(), 3);
+// it2 指向 nums[5] (值为5)</code></pre>
+            </div>
+
+            <div class="keypoint-card">
+                <h4>代码说明</h4>
+                <p>关键点：二分查找框架、循环条件、边界处理。</p>
+            </div>
+
+            
+
+            
+        </div>
+
+        <div class="footer">
+            <p>第 10 页 · 二分算法教学</p>
+        </div>
+    </div>
+</body>
+</html>

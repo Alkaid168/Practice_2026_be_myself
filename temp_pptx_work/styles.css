@@ -1,0 +1,441 @@
+/* 二分算法PPT - 橙色大气简约主题（html2pptx兼容） */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    background: #ffffff;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    width: 960px;   /* 10英寸 × 96dpi = 960px (16:9比例) */
+    height: 540px;  /* 5.625英寸 × 96dpi = 540px */
+    margin: 0;
+    padding: 0;
+    display: flex;  /* 使用flex布局 */
+    overflow: hidden;
+}
+
+/* 幻灯片容器 */
+.slide {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 标题样式 - 橙色主题 */
+.slide-header {
+    margin: 20px 40px 15px 40px;  /* 减小边距 */
+    padding-bottom: 10px;  /* 减小底部填充 */
+    position: relative;
+}
+
+.slide-header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100px;  /* 减小宽度 */
+    height: 6px;   /* 减小高度 */
+    background-color: #ff9800;
+}
+
+h1 {
+    font-size: 48px;  /* 减小字体大小 */
+    color: #e65100;
+    margin: 0 0 10px 0;  /* 减小底部边距 */
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 36px;  /* 减小字体大小 */
+    color: #f57c00;
+    margin: 0 0 15px 0;  /* 减小底部边距 */
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+h3 {
+    font-size: 30px;  /* 减小字体大小 */
+    color: #ff9800;
+    margin: 0 0 12px 0;  /* 减小底部边距 */
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+/* 内容区域 */
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 0 40px;  /* 减小左右填充 */
+    margin-bottom: 15px;  /* 减小底部边距 */
+}
+
+/* 文本段落 */
+.text-card {
+    background-color: #fff8f0;
+    border-left: 8pt solid #ff9800;
+    padding: 15pt 20pt;
+    margin-bottom: 15pt;
+}
+
+.text-card p {
+    font-size: 18pt;
+    margin: 0 0 10pt 0;
+    color: #333333;
+    line-height: 1.3;
+}
+
+.text-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* 列表样式 */
+ul, ol {
+    font-size: 16pt;
+    margin: 0 0 15pt 30pt;
+    line-height: 1.3;
+}
+
+li {
+    margin-bottom: 8pt;
+}
+
+/* 强调文本 */
+.highlight-text {
+    font-size: 18pt;
+    font-weight: bold;
+    color: #e65100;
+    margin: 10pt 0;
+}
+
+/* 代码块 */
+.code-card {
+    background-color: #f5f5f5;
+    border: 2pt solid #e0e0e0;
+    border-left: 8pt solid #ff9800;
+    padding: 15pt;
+    margin: 10pt 0;
+}
+
+.code-card pre {
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 16pt;
+    line-height: 1.2;
+    color: #222222;
+    margin: 0;
+    white-space: pre;
+    overflow-x: auto;
+}
+
+.code-card code {
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 16pt;
+}
+
+/* 图片占位符 */
+.image-container {
+    margin: 20pt 0;
+}
+
+.image-placeholder {
+    background-color: #f8f8f8;
+    border: 2pt dashed #cccccc;
+    padding: 30pt 20pt;
+    text-align: center;
+    min-height: 120pt;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.placeholder-text {
+    color: #666666;
+    font-size: 20pt;
+    font-weight: 600;
+    margin-bottom: 10pt;
+}
+
+.placeholder-subtext {
+    color: #999999;
+    font-size: 16pt;
+}
+
+/* 图表/示意图容器 */
+.diagram-container {
+    background-color: #fff8f0;
+    border: 2pt solid #ffcc80;
+    padding: 20pt;
+    margin: 15pt 0;
+    text-align: center;
+}
+
+/* 红绿灯可视化 */
+.traffic-light-visual {
+    margin: 15pt 0;
+}
+
+.traffic-light-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10pt;
+    margin: 15pt 0;
+    flex-wrap: wrap;
+}
+
+.traffic-light {
+    width: 50pt;
+    height: 50pt;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24pt;
+    font-weight: bold;
+}
+
+.red-light {
+    background-color: #ff5722;
+    color: white;
+}
+
+.green-light {
+    background-color: #4caf50;
+    color: white;
+}
+
+/* 分界线箭头 */
+.divider-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10pt 0;
+    color: #ff9800;
+    font-size: 20pt;
+    font-weight: bold;
+}
+
+/* 强调框 */
+.emphasis-box {
+    background-color: #fff3e0;
+    border: 2pt solid #ffcc80;
+    padding: 15pt;
+    margin: 15pt 0;
+}
+
+.emphasis-box p {
+    font-size: 18pt;
+    margin: 0;
+    color: #5d4037;
+    line-height: 1.3;
+}
+
+/* 关键点卡片 */
+.keypoint-card {
+    background-color: #ffffff;
+    border: 2pt solid #ff9800;
+    border-radius: 8pt;
+    padding: 15pt;
+    margin: 10pt 0;
+    box-shadow: 0 4pt 8pt rgba(0, 0, 0, 0.1);
+}
+
+.keypoint-card h4 {
+    font-size: 18pt;
+    color: #e65100;
+    margin: 0 0 10pt 0;
+    font-weight: bold;
+}
+
+/* 页脚 */
+.footer {
+    margin: 0 30pt 10pt 30pt;
+    text-align: right;
+    color: #999999;
+    font-size: 14pt;
+    font-weight: 500;
+}
+
+/* 封面页 */
+.cover-slide {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 40pt;
+}
+
+.cover-header {
+    margin-bottom: 30pt;
+    position: relative;
+    padding-bottom: 15pt;
+}
+
+.cover-header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100pt;
+    height: 5pt;
+    background-color: #ff9800;
+}
+
+.cover-slide h1 {
+    font-size: 48pt;
+    color: #e65100;
+    margin: 0 0 15pt 0;
+}
+
+.cover-slide h2 {
+    font-size: 30pt;
+    color: #ff9800;
+    margin: 0 0 30pt 0;
+}
+
+.cover-content {
+    font-size: 24pt;
+    color: #666666;
+    max-width: 450pt;
+    line-height: 1.4;
+    margin: 0 auto;
+}
+
+/* 装饰元素 */
+.decorative-line {
+    height: 3pt;
+    background-color: #ffcc80;
+    margin: 20pt 0;
+    width: 70%;
+    max-width: 350pt;
+}
+
+.decorative-circle {
+    width: 15pt;
+    height: 15pt;
+    background-color: #ff9800;
+    border-radius: 50%;
+    margin: 0 auto 20pt auto;
+}
+
+/* 目录页 */
+.toc-slide .content {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);  /* 改为单列 */
+    gap: 10pt;
+    padding-top: 5pt;
+}
+
+.toc-item {
+    background-color: #fff8e1;
+    border: 2pt solid #ffcc80;
+    padding: 10pt 8pt;
+    font-size: 14pt;
+    color: #5d4037;
+    line-height: 1.1;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding-left: 15pt;
+}
+
+.toc-item::before {
+    content: '';
+    position: absolute;
+    left: 10pt;
+    width: 8pt;
+    height: 8pt;
+    background-color: #ff9800;
+    border-radius: 50%;
+}
+
+/* 章节标题 */
+.section-title {
+    font-size: 20pt;
+    color: #e65100;
+    font-weight: bold;
+    margin: 15pt 0 10pt 0;
+    padding-bottom: 8pt;
+    border-bottom: 2pt solid #ffcc80;
+}
+
+/* 例题页 */
+.example-card {
+    background-color: #ffffff;
+    border: 2pt solid #e0e0e0;
+    border-left: 8pt solid #ff9800;
+    padding: 15pt;
+    margin: 15pt 0;
+}
+
+.example-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15pt;
+}
+
+.example-title {
+    font-size: 20pt;
+    color: #333333;
+    font-weight: bold;
+}
+
+.example-difficulty {
+    background-color: #ff9800;
+    color: white;
+    padding: 4pt 10pt;
+    font-size: 16pt;
+    font-weight: 600;
+    border-radius: 10pt;
+}
+
+.example-content {
+    font-size: 18pt;
+    color: #444444;
+    line-height: 1.3;
+}
+
+/* 解题思路 */
+.solution-box {
+    background-color: #f9f9f9;
+    border: 1pt solid #ddd;
+    padding: 15pt;
+    margin-top: 15pt;
+}
+
+.solution-title {
+    font-size: 18pt;
+    color: #ff9800;
+    font-weight: bold;
+    margin-bottom: 10pt;
+}
+
+/* 布局辅助类 */
+.flex-row {
+    display: flex;
+    gap: 20pt;
+    margin: 20pt 0;
+}
+
+.flex-col {
+    flex: 1;
+}
+
+/* 警告：避免内容溢出 */
+.overflow-warning {
+    color: #ff5722;
+    font-size: 16pt;
+    font-style: italic;
+    margin-top: 10pt;
+}

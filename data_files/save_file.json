@@ -1,0 +1,14 @@
+{
+    "name": "傲娇18号",
+    "level": 5,
+    "is_alive": true,
+    "skills": [
+        "吐槽",
+        "复读",
+        "生闷气"
+    ],
+    "attributes": {
+        "strength": 10,
+        "intelligence": 80
+    }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>边界问题：左闭右开 vs 左闭右闭 - 二分算法教学</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="slide ">
+        <div class="slide-header">
+            <h1>边界问题：左闭右开 vs 左闭右闭</h1>
+            
+        </div>
+
+        <div class="content">
+            
+            <div class="text-card">
+                <p>两种常见的区间表示：</p><p></p><p>1. 左闭右开 [left, right)</p><p>   - while (left < right)</p><p>   - right = mid 或 left = mid + 1</p><p>   - 最终 left == right</p><p></p><p>2. 左闭右闭 [left, right]</p><p>   - while (left <= right)</p><p>   - right = mid - 1 或 left = mid + 1</p><p>   - 最终 left > right</p>
+            </div>
+
+            
+            <div class="image-container">
+                <div class="image-placeholder">
+                    <p class="placeholder-text">示意图</p>
+                    <p class="placeholder-subtext">可插入红绿灯法图示</p>
+                </div>
+            </div>
+            
+
+            
+            <div class="traffic-light-visual">
+                <div class="traffic-light-container">
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="divider-arrow">
+                        <p>→ 分界线 →</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                </div>
+            </div>
+            
+
+            
+
+            
+        </div>
+
+        <div class="footer">
+            <p>第 21 页 · 二分算法教学</p>
+        </div>
+    </div>
+</body>
+</html>

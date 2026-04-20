@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>避免死循环的技巧 - 二分算法教学</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="slide ">
+        <div class="slide-header">
+            <h1>避免死循环的技巧</h1>
+            
+        </div>
+
+        <div class="content">
+            
+            <div class="text-card">
+                <p>常见错误：</p><p>1. mid 计算使用 (left + right) / 2 可能导致整数溢出</p><p>   → 使用 left + (right - left) / 2</p><p>2. 更新 left = mid 可能导致死循环</p><p>   → 确保区间每次都会缩小</p><p>3. 浮点数二分的 eps 设置过小可能导致无限循环</p><p>   → 设置最大迭代次数</p>
+            </div>
+
+            
+            <div class="image-container">
+                <div class="image-placeholder">
+                    <p class="placeholder-text">示意图</p>
+                    <p class="placeholder-subtext">可插入红绿灯法图示</p>
+                </div>
+            </div>
+            
+
+            
+            <div class="traffic-light-visual">
+                <div class="traffic-light-container">
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="divider-arrow">
+                        <p>→ 分界线 →</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                </div>
+            </div>
+            
+
+            
+
+            
+        </div>
+
+        <div class="footer">
+            <p>第 22 页 · 二分算法教学</p>
+        </div>
+    </div>
+</body>
+</html>

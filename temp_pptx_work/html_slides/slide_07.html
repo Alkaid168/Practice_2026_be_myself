@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>二分查找基本思想 - 二分算法教学</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="slide ">
+        <div class="slide-header">
+            <h1>二分查找基本思想</h1>
+            
+        </div>
+
+        <div class="content">
+            
+            <div class="text-card">
+                <p>1. 确定搜索区间 [left, right]</p><p>2. 计算中间位置 mid = left + (right - left) / 2</p><p>3. 检查 mid 处的「颜色」</p><p>   - 如果是红色（不满足条件）：left = mid + 1</p><p>   - 如果是绿色（满足条件）：right = mid</p><p>4. 重复直到 left == right</p>
+            </div>
+
+            
+            <div class="image-container">
+                <div class="image-placeholder">
+                    <p class="placeholder-text">示意图</p>
+                    <p class="placeholder-subtext">可插入红绿灯法图示</p>
+                </div>
+            </div>
+            
+
+            
+            <div class="traffic-light-visual">
+                <div class="traffic-light-container">
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="traffic-light red-light">
+                        <p>🔴</p>
+                    </div>
+                    <div class="divider-arrow">
+                        <p>→ 分界线 →</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                    <div class="traffic-light green-light">
+                        <p>🟢</p>
+                    </div>
+                </div>
+            </div>
+            
+
+            
+
+            
+        </div>
+
+        <div class="footer">
+            <p>第 7 页 · 二分算法教学</p>
+        </div>
+    </div>
+</body>
+</html>
